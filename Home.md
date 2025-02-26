@@ -8,7 +8,8 @@
 |  조수현(Soohyun Jo)  |  박주현(Juhyun Park)  |
 |:----:|:----:|
 |  FE  | Design & FE |
-|![soohyun](./src/assets/profile/soohyun_jo.jpg)|![juhyun](./src/assets/profile/juhyun_park.jpg)|
+|![soohyun](https://github.com/user-attachments/assets/7ef60734-37f8-41d0-a237-a5bf21f2efaf)|![juhyuny](https://github.com/user-attachments/assets/28e19159-29d4-4728-a485-50af82ab6f9f) |
+
 
 
 ## 🛠️ Tech
