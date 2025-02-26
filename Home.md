@@ -8,7 +8,7 @@
 |  조수현(Soohyun Jo)  |  박주현(Juhyun Park)  |
 |:----:|:----:|
 |  FE  | Design & FE |
-|![soohyun](https://github.com/user-attachments/assets/7ef60734-37f8-41d0-a237-a5bf21f2efaf)|![juhyuny](https://github.com/user-attachments/assets/28e19159-29d4-4728-a485-50af82ab6f9f) |
+|<img src="https://github.com/user-attachments/assets/7ef60734-37f8-41d0-a237-a5bf21f2efaf" alt="soohyun" width="300"/>|<img src="https://github.com/user-attachments/assets/28e19159-29d4-4728-a485-50af82ab6f9f" alt="juhyun" width="300"/> |
 
 
 
@@ -35,7 +35,7 @@
 |            |            |            |            |            |            |            |
 |     16     |     17     |     18     |     19     |     20     |     21     |     22     |    
 |            |            |            |            |            |            |            |
-|     <a href="#" style="color: red;">23</a>     |     24     |     25     |     26     |     27     |     28     |     1      |
+|     <span style="color: red;">23</span>     |     24     |     25     |     26     |     27     |     28     |     1      |
 |            |            |            |            |            |            |            |
 
 ### 2025년 3월
